@@ -1,5 +1,7 @@
-#### Para FRONT-END:
+Front:
  - Tauri
    - React (ts) para desenvolvimento de UI
    - Rust para lógica de negócios
- - Kotlin para o backend
+
+Back:
+ - Kotlin
